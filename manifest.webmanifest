@@ -1,0 +1,19 @@
+{
+  "id": "/aura/",
+  "name": "Aura: cildine göre içerik analizi",
+  "short_name": "Aura",
+  "description": "Kozmetik ürünün barkodunu okut, içeriklerinin cildine uyup uymadığını gör.",
+  "lang": "tr",
+  "start_url": "/aura/",
+  "scope": "/aura/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F0F4F2",
+  "theme_color": "#F0F4F2",
+  "categories": ["beauty", "lifestyle"],
+  "icons": [
+    { "src": "/aura/simge/192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/aura/simge/512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/aura/simge/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

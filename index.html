@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Aura</title>
+    <meta name="description" content="Kozmetik ürünün barkodunu okut, içeriklerinin cildine uyup uymadığını gör." />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="theme-color" content="#F0F4F2" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0D1412" media="(prefers-color-scheme: dark)" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Aura" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <link rel="manifest" href="/aura/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/aura/simge/apple-touch-icon.png" />
+    <style id="expo-reset">
+      html, body { height: 100%; }
+      body { overflow: hidden; }
+      #root { display: flex; height: 100%; flex: 1; }
+    </style>
+    <style>
+      :root { color-scheme: light dark; --zemin: #f0f4f2; --yazi: #14211e; --soluk: #51625c; }
+      @media (prefers-color-scheme: dark) { :root { --zemin: #0d1412; --yazi: #ecf2ef; --soluk: #9fb1aa; } }
+      html, body { margin: 0; background: var(--zemin); overscroll-behavior: none; }
+      body { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; touch-action: manipulation; }
+      #acilis { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; background: var(--zemin); }
+      #acilis img { width: 104px; height: 104px; border-radius: 24px; }
+      noscript { position: fixed; inset: auto 24px 15%; text-align: center; font: 16px/1.5 system-ui; color: var(--soluk); }
+    </style>
+  <link rel="icon" href="/aura/favicon.ico"/></head>
+  <body>
+    <div id="acilis" role="status" aria-label="Aura açılıyor"><img src="/aura/simge/192.png" alt="" /></div>
+    <noscript>Aura'nın çalışması için tarayıcında JavaScript açık olmalı.</noscript>
+    <div id="root"></div>
+  <script src="/aura/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/aura/_expo/static/js/web/__common-ecaadcee739673f3b2e2fb19a54e64ea.js" defer></script><script src="/aura/_expo/static/js/web/entry-f3a95b9dbabd44a5b13b87b02b5139ec.js" defer></script>
+</body>
+</html>
